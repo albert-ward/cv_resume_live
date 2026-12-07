@@ -1,0 +1,282 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage[a4paper, top={1in}, bottom={1in}, left={1.15in}, right={1.15in}]{geometry}
+
+\usepackage{latexsym}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{amsfonts} 
+
+% Page colouring, fonts, and logos
+\usepackage{pagecolor}
+
+% Sans serif
+\usepackage{cmbright}
+\usepackage[default]{opensans}
+
+\usepackage{fontawesome} % For faicons
+% ---
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{0in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{0in}
+\addtolength{\topmargin}{0in}
+\addtolength{\textheight}{0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% ---
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-2pt}\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{2pt}]
+
+% ---
+
+% Custom commands
+\newcommand{\resumeItem}[1]{%
+  \item\small{
+    #1
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{4pt}\item%
+    \begin{tabular*}{1\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\[1pt]
+      \textmd{\small#3} & \textmd{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{1pt}
+    \begin{tabular*}{1\textwidth}{l@{\extracolsep{\fill}}r}
+      \textmd{\small#1} & \textmd{\small #2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-8pt}}
+\renewcommand{\labelitemii}{$\circ$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0em,label={},itemsep=12pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\resumeTech}[2]{
+ \textbf{#1:} #2
+}
+
+\colorlet{urlcolor}{blue}
+
+% DOCUMENT MAIN
+\begin{document}
+
+\vspace{2em}
+
+% HEADING
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r}
+  \textbf{\LARGE Albert Ward} & \href{mailto:albertjamesward@gmail.com}{{albertjamesward@gmail.com}} \\[4pt]
+
+  \begin{minipage}[t]{0.63\textwidth}
+    \vspace{-3pt}
+    \setlength{\parskip}{2pt} 
+    \small
+    \raggedright
+  \end{minipage}
+  &
+  \begin{minipage}[t]{0.4\textwidth}
+    \raggedleft
+    \href{https://www.linkedin.com/in/albertjward/}{\faicon{linkedin} \color{black} {LinkedIn}} \hspace{1pt}
+    \href{https://www.albertward.org}{\faicon{link} \color{black} {Website}} \\[3pt]
+    \href{https://github.com/albert-ward}{\faicon{github} \color{black} {GitHub}} \hspace{1pt}
+    \href{https://scholar.google.com/citations?user=ISG6aFQAAAAJ}{\faicon{graduation-cap} \color{black} {Google Scholar}}\\[3pt]
+    %\faicon{code} R, Python, JavaScript, HTML 
+  \end{minipage} \\
+
+\end{tabular*}
+
+\vspace{3em}
+
+\vspace{0.5em}
+
+% EXPERIENCE
+\section{Professional experience}
+  \resumeSubHeadingListStart
+\vspace{-0.5em}
+\resumeSubheading
+      {University of Cambridge}{Cambridge}
+      {ERC Postdoctoral Fellow}{2026 -- Present}
+\resumeItemListStart
+ 
+      \resumeItemListEnd
+
+      \resumeSubheading
+      {Centre for the Governance of AI}{London}
+      {Visiting Fellow}{Jan -- Apr 2027}
+\resumeItemListStart
+ 
+      \resumeItemListEnd
+      
+  \resumeSubheading
+      {More in Common}{London}
+      {Senior Fellow}{Jan -- Jul 2026}
+\resumeItemListStart
+\resumeItem{Led original funded national and international research on behavioural science}
+\resumeItem{Wrote and spoke on public opinion for policy, media, and academic audiences}
+\resumeItem{Statistical modelling (incld. MRP) of public opinion data}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {BBC}{London}
+      {Elections Analyst}{2024 -- 2026}
+      \resumeItemListStart
+      \resumeItem{On-air analysis and editorial support during national election coverage}
+      \resumeItem{Part of the small team that produced the 2024 general election \href{https://www.ipsos.com/en-uk/another-successful-uk-exit-poll-ipsos}{\textcolor{gray}{exit poll}}}
+\resumeItemListEnd
+
+\vspace{0.5em}
+
+ \resumeSubheading
+      {Harvard University}{Cambridge, MA}
+      {Visiting Fellow, Dept of Government}{2024 -- 2025}
+      \resumeItemListStart
+      \resumeItem{Externally funded polling project on US political polarization}
+      \resumeItem{Advised graduate researchers on quantitative methods}
+      \resumeItemListEnd
+
+  \vspace{0.5em}
+  
+\resumeSubheading
+      {Jesus College and Hertford College, Oxford}{Oxford}
+      {Lecturer in Politics}{2023 -- 2025}
+      \resumeItemListStart
+      \resumeItem{Lectures and seminars across politics modules; managed tutors and course design}
+\resumeItem{Designed and led R-based quantitative methods teaching}
+\resumeItem{Undergraduate supervision and dissertation advising}
+      \resumeItemListEnd
+
+\vspace{0.5em}
+
+\resumeSubheading
+      {United Nations Development Programme}{Oxford and New York}
+      {Report Author}{2023 -- 2024}
+      \resumeItemListStart
+      \resumeItem{Designed survey instruments and weighting for the \href{https://peoplesclimate.vote}{\textcolor{gray}{Peoples' Climate Vote}} (73,000 respondents, 50 countries) and co-authored the final report (see Publications)}
+      \resumeItem{Managed research assistants across country teams}
+      \resumeItemListEnd
+
+\vspace{0.5em}
+
+\resumeSubheading
+      {LSE British Politics and Policy} {Remote}
+      {Writer}{2022 -- 2023}
+\resumeItemListStart
+      \resumeItem{Policy analyses for policy and media audiences; commentary for national broadcasters}
+      \resumeItemListEnd
+
+\newpage
+
+\resumeSubheading
+  {Oxford University / UK Parliament}{Oxford and London}
+  {Early career research}{2020 -- 2022}
+  \resumeItemListStart
+\resumeItem{Quantitative and qualitative research on social division, \href{https://www.theguardian.com/politics/2020/dec/09/labour-red-wall-seats-lost-to-conservatives-in-2019-might-be-lost-for-good}{\textcolor{gray}{cited in national media}}}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\vspace{0.5em}
+
+\section{Education}
+\vspace{-0.5em}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Oxford}{}
+      {DPhil (PhD) Political Science}{2021 -- 2025}
+      \resumeItemListStart
+      \resumeItem{Thesis on how neighbourhood context shapes political attitudes and behaviour, using high-resolution electoral data and original surveys. Supervised by Prof James Tilley}
+       \resumeItem{Designed and ran surveys and experiments in Europe and the US}
+        \resumeItem{Nominated for APSA William Anderson Award for best thesis}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\vspace{-1em}
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {London School of Economics}{}
+      {MSc (Hons) Comparative Government (Distinction)}{2019 -- 2020}
+  \resumeSubHeadingListEnd
+
+\vspace{-1em}
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of York}{}
+      {BA (Hons) Philosophy, Politics and Economics}{2016 -- 2019}
+  \resumeSubHeadingListEnd
+
+\vspace{0.1em}
+% PUBLIC ENGAGEMENT
+\section{Media \& public engagement}
+
+%\vspace{0.5em}
+  
+  \resumeSubHeadingListStart
+
+\resumeSubItem{BBC elections analyst for the 2024 general election and the 2024 and 2025 locals. Contributor to \textit{The Times}, \textit{The Guardian}, \textit{The Spectator}, \textit{LSE British Politics and Policy}, \textit{OxPol}, and the \textit{Oxford Review of Books}; appearances on the \textit{PoliticsHome} and \textit{ITV News} podcasts}
+
+  \resumeSubHeadingListEnd
+  
+\vspace{0.5em}
+
+% PUBLICATIONS
+\section{Selected publications}
+
+%\vspace{0.5em}
+ 
+  \resumeSubHeadingListStart
+       \resumeSubItem{\textit{Our Land: Why We Love Where We Live, and Why We Fight Over It}. Book manuscript}
+
+   \vspace{-0.5em}
+
+    \resumeSubItem{'Predicting reproducibility and robustness of economics and political science research'. Revise and resubmit at the  \textit{American Economic Review} (w/ Abel Brodeur and others)}
+
+   \vspace{-0.5em}
+   
+    \resumeSubItem{2025. \href{https://www.tandfonline.com/doi/full/10.1080/13501763.2025.2479532}{\textcolor{gray}{Regional spending does not affect support for the European Union.} Journal of European Public Policy (Lead author, w/ James Tilley and Sara Hobolt)}}
+
+\vspace{-0.5em}
+
+    \resumeSubItem{2024. \href{https://www.undp.org/publications/peoples-climate-vote-2024}{\textcolor{gray}{Peoples' Climate Vote.} New York: United Nations Development Programme (w/ Steve Fisher and others)}}
+    
+  \resumeSubHeadingListEnd
+
+\vspace{0.5em}
+
+% PROGRAMMING SKILLS
+
+\section{Research expertise}
+
+%\vspace{0.3em}
+
+  \resumeSubHeadingListStart
+
+\resumeSubItem{Evidence-led behavioural and political science research across quantitative and qualitative methods: spanning public opinion, survey research, experiments and focus groups, advanced statistical modelling (MRP, causal inference, machine learning) and the analysis of large-scale administrative, electoral and geographic data. Working primarily in R and Python. Particular strength in grounding policy in robust evidence and turning complex findings into clear briefings and interactive visuals for decision-makers, media and the public}{}
+
+\resumeSubHeadingListEnd
+
+\end{document}
